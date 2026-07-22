@@ -1,6 +1,6 @@
 ---
 title: "**Benchmarking energy calculations using formal proofs**"
-authors: "Ugwuanyi, E.D, Jones,C.T., Velkey, J, & Josephson, T. R."
+authors: "Ugwuanyi, E. D, Jones, C. T., Velkey, J, & Josephson, T. R."
 pub_date: '2025-08-11'
 journal: 'Molecular Physics'
 doi: 10.1080/00268976.2025.2539421
