@@ -3,7 +3,7 @@ name: Demarko Fulcher
 pronouns: he/him
 startdate: 2026-08-01
 enddate: YYYY-MM-DD
-image: /static/img/members/demarko.png
+image: /static/img/demarko.png
 position: PhD Student, CSEE
 email: demarkf1 [at] umbc.edu
 scholar: 
